@@ -6,18 +6,32 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "npx tsx --env-file=.env.local --test scripts/test-regression.ts && npx tsx scripts/validate-engine.ts && npx tsx scripts/validate-phase6.ts && npx tsx --test scripts/test-autonomy-remediation.ts && npx tsx --test scripts/test-document-13-oracles.ts && npx tsx --test src/lib/shared/__tests__/resolve-ssot.test.ts src/lib/shared/__tests__/lease-calc.test.ts"
   },
   "dependencies": {
+    "dexie": "^4.4.6",
+    "dotenv": "^18.0.5",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.8",
+    "lucide-react": "^1.50.0",
+    "mysql2": "^3.24.5",
     "next": "16.3.7",
+    "papaparse": "^5.7.0",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "recharts": "^3.10.1",
+    "uuid": "^14.0.2",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/jspdf": "^1.3.3",
     "@types/node": "^20",
+    "@types/papaparse": "^5.5.2",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/uuid": "^10.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.3.7",
     "tailwindcss": "^4",

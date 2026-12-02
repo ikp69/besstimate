@@ -1,0 +1,261 @@
+{
+  "_notice": "Synthetic QA data only. This file is a reference payload based on the field names in the supplied audit notes; BESStimate may not support direct JSON import. Confirm types.ts and enum values before using programmatic import. Never present this as a real customer survey.",
+  "survey": {
+    "institutionName": "BESStimate Synthetic Test Campus",
+    "institutionType": "university",
+    "campusName": "Main Campus — Test Data Set A",
+    "address": "Synthetic Test Campus, Noida, Uttar Pradesh, India",
+    "latitude": null,
+    "longitude": null,
+    "contactName": "Test Facilities Manager",
+    "contactPhone": "9999999999",
+    "contactEmail": "facilities@example.com",
+    "surveyorName": "BESStimate QA Surveyor",
+    "surveyorPhone": "9999999999",
+    "surveyDate": "2026-10-10"
+  },
+  "electrical": {
+    "connectionType": "HT",
+    "sanctionedLoadKw": 600,
+    "powerFactor": 0.9,
+    "contractDemandKva": 667,
+    "transformerKva": 1000,
+    "transformerCount": 1,
+    "meterType": "Three-phase smart TOD meter (test)"
+  },
+  "dgSets": [
+    {
+      "label": "DG-1 — Campus backup",
+      "kvaRating": 250,
+      "powerFactor": 0.8,
+      "kwRatingDerived": 200,
+      "avgRunHoursDay": 0.5,
+      "dieselCostPerLitre": 92,
+      "litresPerHour": 40
+    }
+  ],
+  "solar": {
+    "kwpInstalled": 100,
+    "peakPowerKw": 82,
+    "inverterCapacityKw": 80,
+    "annualGenerationKwh": 134685,
+    "netMetering": true,
+    "exportRatePerKwh": 3.5
+  },
+  "outage": {
+    "avgOutagesPerMonth": 12,
+    "avgDurationMinutes": 75,
+    "notes": "Synthetic profile: intermittent grid outages; DG used during some outages. Keep this separate from required BESS backup hours."
+  },
+  "loads": [
+    {
+      "equipmentName": "Academic classroom split ACs",
+      "category": "hvac",
+      "quantity": 60,
+      "ratedKw": 1.65,
+      "usageHours": 8,
+      "isCritical": false,
+      "diversityFactor": 0.75,
+      "utilizationFactor": 0.8
+    },
+    {
+      "equipmentName": "Classroom LED lights",
+      "category": "lighting",
+      "quantity": 360,
+      "ratedKw": 0.04,
+      "usageHours": 8,
+      "isCritical": false,
+      "diversityFactor": 0.75,
+      "utilizationFactor": 0.9
+    },
+    {
+      "equipmentName": "Classroom fans",
+      "category": "hvac",
+      "quantity": 120,
+      "ratedKw": 0.075,
+      "usageHours": 8,
+      "isCritical": false,
+      "diversityFactor": 0.75,
+      "utilizationFactor": 0.6
+    },
+    {
+      "equipmentName": "Computer lab PCs",
+      "category": "it",
+      "quantity": 60,
+      "ratedKw": 0.15,
+      "usageHours": 8,
+      "isCritical": false,
+      "diversityFactor": 1.0,
+      "utilizationFactor": 0.8
+    },
+    {
+      "equipmentName": "Computer lab split ACs",
+      "category": "hvac",
+      "quantity": 4,
+      "ratedKw": 1.65,
+      "usageHours": 8,
+      "isCritical": false,
+      "diversityFactor": 1.0,
+      "utilizationFactor": 0.8
+    },
+    {
+      "equipmentName": "Library HVAC plant",
+      "category": "hvac",
+      "quantity": 1,
+      "ratedKw": 25,
+      "peakKw": 35,
+      "usageHours": 10,
+      "isCritical": false
+    },
+    {
+      "equipmentName": "Central chiller / HVAC plant",
+      "category": "hvac",
+      "quantity": 1,
+      "ratedKw": 110,
+      "peakKw": 165,
+      "usageHours": 10,
+      "isCritical": false
+    },
+    {
+      "equipmentName": "Additional AHU / ventilation plant",
+      "category": "hvac",
+      "quantity": 1,
+      "ratedKw": 30,
+      "peakKw": 40,
+      "usageHours": 10,
+      "isCritical": false
+    },
+    {
+      "equipmentName": "Domestic water pumps",
+      "category": "pumps",
+      "quantity": 2,
+      "ratedKw": 7.5,
+      "peakKw": 11,
+      "usageHours": 3,
+      "isCritical": false
+    },
+    {
+      "equipmentName": "Lift motors",
+      "category": "other",
+      "quantity": 2,
+      "ratedKw": 7.5,
+      "peakKw": 12,
+      "usageHours": 2,
+      "isCritical": false
+    },
+    {
+      "equipmentName": "Laboratory equipment",
+      "category": "industrial",
+      "quantity": 1,
+      "ratedKw": 25,
+      "peakKw": 35,
+      "usageHours": 5,
+      "isCritical": false
+    },
+    {
+      "equipmentName": "Auditorium HVAC",
+      "category": "hvac",
+      "quantity": 1,
+      "ratedKw": 35,
+      "peakKw": 50,
+      "usageHours": 4,
+      "isCritical": false
+    },
+    {
+      "equipmentName": "Canteen / kitchen equipment",
+      "category": "other",
+      "quantity": 1,
+      "ratedKw": 15,
+      "peakKw": 20,
+      "usageHours": 5,
+      "isCritical": false
+    },
+    {
+      "equipmentName": "Campus data centre and network core",
+      "category": "it",
+      "quantity": 1,
+      "ratedKw": 18,
+      "peakKw": 21,
+      "usageHours": 24,
+      "isCritical": true
+    },
+    {
+      "equipmentName": "General sockets / small power",
+      "category": "other",
+      "quantity": 1,
+      "ratedKw": 20,
+      "peakKw": 25,
+      "usageHours": 8,
+      "isCritical": false
+    },
+    {
+      "equipmentName": "Workshop / maker-space equipment",
+      "category": "industrial",
+      "quantity": 1,
+      "ratedKw": 20,
+      "peakKw": 30,
+      "usageHours": 5,
+      "isCritical": false
+    }
+  ],
+  "readings": [
+    { "timestamp": "2026-10-10T06:00:00", "kw": 70, "kva": 77.8, "powerFactor": 0.9, "voltageR": 231, "voltageY": 230, "voltageB": 232 },
+    { "timestamp": "2026-10-10T10:00:00", "kw": 310, "kva": 344.4, "powerFactor": 0.9, "voltageR": 230, "voltageY": 229, "voltageB": 231 },
+    { "timestamp": "2026-10-10T14:00:00", "kw": 432, "kva": 480, "powerFactor": 0.9, "voltageR": 228, "voltageY": 228, "voltageB": 230 },
+    { "timestamp": "2026-10-10T18:00:00", "kw": 260, "kva": 288.9, "powerFactor": 0.9, "voltageR": 232, "voltageY": 231, "voltageB": 233 },
+    { "timestamp": "2026-10-10T22:00:00", "kw": 90, "kva": 100, "powerFactor": 0.9, "voltageR": 233, "voltageY": 232, "voltageB": 234 }
+  ],
+  "bills": [
+    { "billMonth": "2026-09", "kwhConsumed": 115000, "maxDemandKva": 425, "billAmount": 1012000, "excessDemandSurchargePerKva": 750 },
+    { "billMonth": "2026-08", "kwhConsumed": 128000, "maxDemandKva": 448, "billAmount": 1126400, "excessDemandSurchargePerKva": 750 },
+    { "billMonth": "2026-07", "kwhConsumed": 120000, "maxDemandKva": 480, "billAmount": 1056000, "excessDemandSurchargePerKva": 750 },
+    { "billMonth": "2026-06", "kwhConsumed": 95000, "maxDemandKva": 380, "billAmount": 836000, "excessDemandSurchargePerKva": 750 }
+  ],
+  "tariff": {
+    "energyChargePerKwh": 8.2,
+    "demandChargePerKvaMonth": 420,
+    "exportRatePerKwh": 3.5,
+    "todSlabs": [
+      { "label": "off_peak", "startTime": "22:00", "endTime": "06:00", "ratePerKwh": 6.15 },
+      { "label": "normal", "startTime": "06:00", "endTime": "18:00", "ratePerKwh": 8.2 },
+      { "label": "peak", "startTime": "18:00", "endTime": "22:00", "ratePerKwh": 11.5 }
+    ]
+  },
+  "backupReq": { "requiredBackupHours": 3.0 },
+  "criticalLoads": [
+    { "customName": "Campus data centre and network core", "kw": 18, "selected": true },
+    { "customName": "Emergency / egress lighting circuits", "kw": 12, "selected": true },
+    { "customName": "Fire alarm, CCTV and access-control systems", "kw": 5, "selected": true },
+    { "customName": "Essential water-pump load", "kw": 15, "selected": true },
+    { "customName": "Laboratory cold storage / freezers", "kw": 8, "selected": true },
+    { "customName": "Essential ventilation", "kw": 12, "selected": true },
+    { "customName": "Communications / designated emergency circuit", "kw": 16, "selected": true }
+  ],
+  "objectives": [
+    { "objective": "peak_shaving", "priorityRank": 1 },
+    { "objective": "reduce_dg", "priorityRank": 2 },
+    { "objective": "backup", "priorityRank": 3 },
+    { "objective": "solar_shift_or_tod_arbitrage", "priorityRank": 4 }
+  ],
+  "feasibility": {
+    "areaLengthM": 14,
+    "areaWidthM": 7,
+    "distanceToPanelM": 30,
+    "distanceToTransformerM": 20,
+    "truckAccess": true,
+    "craneAccess": true,
+    "ambientTempMaxC": 44,
+    "ambientTempMinC": 4,
+    "floodRisk": "low",
+    "waterIngressRisk": false,
+    "fireDetection": true,
+    "fireSuppression": true,
+    "combustiblesNearby": false
+  },
+  "photos": [
+    { "tag": "bess_location", "dataUrl": "UPLOAD_A_TEST_IMAGE_IN_UI" },
+    { "tag": "main_panel", "dataUrl": "UPLOAD_A_TEST_IMAGE_IN_UI" },
+    { "tag": "transformer", "dataUrl": "UPLOAD_A_TEST_IMAGE_IN_UI" },
+    { "tag": "meter", "dataUrl": "UPLOAD_A_TEST_IMAGE_IN_UI" }
+  ]
+}
